@@ -15,7 +15,7 @@
 This project follows a central security repository located at:
 
 ```
-C:\Users\Utku\Desktop\security for apps
+C:\Users\Utku\Desktop\praesidium
 ```
 
 <!-- If the central repo lives elsewhere on this machine (or was cloned from the

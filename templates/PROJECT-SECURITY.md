@@ -5,7 +5,7 @@
 
 # SECURITY.md - <project name>
 
-> Central standards: `C:\Users\Utku\Desktop\security for apps` (see this project's
+> Central standards: `C:\Users\Utku\Desktop\praesidium` (see this project's
 > `AGENTS.md`). This document records how *this* project applies, extends, or - via
 > recorded decisions - deviates from them.
 > Last updated: <date>
@@ -52,7 +52,7 @@
 
 ## Incident response pointers
 
-- Playbooks: `C:\Users\Utku\Desktop\security for apps\incident-response\`
+- Playbooks: `C:\Users\Utku\Desktop\praesidium\incident-response\`
 - Project-specific contacts/consoles: <hosting dashboard URL, DB console URL, domain
   registrar, status page - the things you'd need at 2am>
 

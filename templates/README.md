@@ -38,8 +38,8 @@ find project details creeping into a central standard, same in reverse.
    project's root; adjust the central path if it moves):
 
 ```
-cp "C:\Users\Utku\Desktop\security for apps\templates\PROJECT-SECURITY.md"     SECURITY.md
-cp "C:\Users\Utku\Desktop\security for apps\templates\PROJECT-THREAT-MODEL.md" THREAT-MODEL.md
+cp "C:\Users\Utku\Desktop\praesidium\templates\PROJECT-SECURITY.md"     SECURITY.md
+cp "C:\Users\Utku\Desktop\praesidium\templates\PROJECT-THREAT-MODEL.md" THREAT-MODEL.md
 mkdir security-decisions
 ```
 
