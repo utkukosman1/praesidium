@@ -42,6 +42,7 @@ security decisions locally.
 | [checklists/](checklists/) | Me at each project stage | Actionable gates linked back to standards |
 | [incident-response/](incident-response/) | Me under pressure | Emergency card → process → scenario playbooks |
 | [learning/](learning/) | Me | Education: why the standards say what they say |
+| [docs-tr/](docs-tr/) | Me | Turkish quick guide to how this whole system works |
 
 Rule of thumb: **standards prescribe, learning explains.** If you want the rule, read the
 standard; if you want to understand it, read the linked learning doc.
@@ -72,6 +73,25 @@ path. This keeps one source of truth: when a standard improves, every project be
 its next consultation, with no sync step.
 
 ## How an AI coding agent uses this
+
+```mermaid
+flowchart TD
+    T["You give the agent a task"] --> PA
+    subgraph PROJ["Project repo (e.g. invoicely)"]
+        PA["Project AGENTS.md<br>the project's own file: build, tests, conventions<br>+ pasted Security section from praesidium"]
+        PC["Project security context<br>SECURITY.md / THREAT-MODEL.md / security-decisions/"]
+    end
+    subgraph CENT["Central repo (praesidium)"]
+        CA["AGENTS.md<br>12 non-negotiable rules + routing table"]
+        ST["The one relevant standard<br>standards/*.md"]
+    end
+    PA -->|"security-sensitive change:<br>go read the central AGENTS.md"| CA
+    CA -->|"routing table picks the topic"| ST
+    PA -->|"read project decisions first"| PC
+    ST --> OUT["Implementation that follows the standard<br>+ negative tests"]
+    PC -->|"recorded project decisions<br>override central defaults"| OUT
+    OUT -->|"conflict with a standard and no<br>decision record? flag it, don't fix silently"| T
+```
 
 1. The project's `AGENTS.md` (its security section) names this repository's path and
    says: read its
