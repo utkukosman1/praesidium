@@ -52,8 +52,8 @@ Yeni bir proje açtığında yapılacaklar. Toplam 10-15 dakika, tehdit modellem
 **Adım 1: İki dosyayı kopyala, bir klasör aç** (proje kökünde):
 
 ```powershell
-Copy-Item "C:\Users\Utku\Desktop\praesidium\templates\PROJECT-SECURITY.md" SECURITY.md
-Copy-Item "C:\Users\Utku\Desktop\praesidium\templates\PROJECT-THREAT-MODEL.md" THREAT-MODEL.md
+Copy-Item "C:\Users\Utku\Dev\my-agents\praesidium\templates\PROJECT-SECURITY.md" SECURITY.md
+Copy-Item "C:\Users\Utku\Dev\my-agents\praesidium\templates\PROJECT-THREAT-MODEL.md" THREAT-MODEL.md
 New-Item -ItemType Directory security-decisions
 ```
 
@@ -88,7 +88,7 @@ nerede gibi), `<!-- -->` talimat yorumlarını sil. En kritik alan: merkez repo'
 saatlik bir oturum yap, sonucu `THREAT-MODEL.md`'ye yaz.
 
 **Kestirme:** Bütün bunları yeni projede agent'a da yaptırabilirsin:
-"praesidium'u bu projeye bağla, yolu şu: `C:\Users\Utku\Desktop\praesidium`".
+"praesidium'u bu projeye bağla, yolu şu: `C:\Users\Utku\Dev\my-agents\praesidium`".
 
 ## 4. Agent zinciri nasıl işliyor?
 
