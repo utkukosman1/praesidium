@@ -7,9 +7,10 @@
 
 ## Wire up the security system
 
-- [ ] **[MUST]** Copy templates into the project (`AGENTS.md`, `SECURITY.md`,
-      `THREAT-MODEL.md`, `security-decisions/`) per [templates/README.md](../templates/README.md);
-      fill the placeholders - especially the central-repo path in `AGENTS.md`.
+- [ ] **[MUST]** Wire up the templates per [templates/README.md](../templates/README.md):
+      copy `SECURITY.md` and `THREAT-MODEL.md`, create `security-decisions/`, paste the
+      `## Security` section into the project's own `AGENTS.md` (create it if missing);
+      fill the placeholders - especially the central-repo path.
 - [ ] **[MUST]** Threat-model session (2–4h) per
       [methodology/threat-modeling.md](../methodology/threat-modeling.md); results into
       `THREAT-MODEL.md`.

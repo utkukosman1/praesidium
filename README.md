@@ -48,11 +48,13 @@ standard; if you want to understand it, read the linked learning doc.
 
 ## Starting a new project
 
-1. **Copy the templates** from [templates/](templates/) into the new project:
-   `PROJECT-AGENTS.md` → the project's `AGENTS.md`, `PROJECT-SECURITY.md` → `SECURITY.md`,
-   `PROJECT-THREAT-MODEL.md` → `THREAT-MODEL.md`. (`SECURITY-DECISION.md` is copied later,
-   once per decision, into the project's `security-decisions/` folder.)
-2. **Fill in the project AGENTS.md** - mainly the absolute path to this repository.
+1. **Wire in the templates** from [templates/](templates/): copy `PROJECT-SECURITY.md`
+   → `SECURITY.md` and `PROJECT-THREAT-MODEL.md` → `THREAT-MODEL.md`; paste the
+   `## Security` section from `PROJECT-AGENTS.md` into the project's **own** `AGENTS.md`
+   (create it if missing - the rest of that file stays the project's: build commands,
+   conventions, etc.). (`SECURITY-DECISION.md` is copied later, once per decision, into
+   the project's `security-decisions/` folder.)
+2. **Fill in the security section** - mainly the absolute path to this repository.
 3. **Run the kickoff checklist**: [checklists/project-kickoff.md](checklists/project-kickoff.md).
 4. **Threat-model the project** using [methodology/threat-modeling.md](methodology/threat-modeling.md);
    write the result into the project's `THREAT-MODEL.md`.
@@ -62,15 +64,17 @@ standard; if you want to understand it, read the linked learning doc.
    and [checklists/pre-launch.md](checklists/pre-launch.md); run
    [checklists/production.md](checklists/production.md) on a schedule after launch.
 
-**What gets copied vs referenced:** only the three template files (plus decision records as
-they accrue) are copied into a project and adapted there. Everything else - standards,
+**What gets copied vs referenced:** only the template content (two copied files, one
+section pasted into the project's `AGENTS.md`, plus decision records as they accrue)
+moves into a project and is adapted there. Everything else - standards,
 methodology, checklists, incident response, learning - stays here and is referenced by
 path. This keeps one source of truth: when a standard improves, every project benefits on
 its next consultation, with no sync step.
 
 ## How an AI coding agent uses this
 
-1. The project's `AGENTS.md` names this repository's path and says: read its
+1. The project's `AGENTS.md` (its security section) names this repository's path and
+   says: read its
    [AGENTS.md](AGENTS.md) first.
 2. Before a security-sensitive change, the agent finds the topic in the routing table and
    reads that one standard (not the whole repo).
@@ -95,7 +99,7 @@ its next consultation, with no sync step.
 
 You start **invoicely**, a SaaS invoicing app with an AI assistant.
 
-1. Copy the three templates in; the project `AGENTS.md` points here.
+1. Wire the templates in; the project `AGENTS.md`'s security section points here.
 2. Kickoff checklist: private repo, `.gitignore` covers `.env`, secret scanning on,
    secrets in a manager - done in an hour.
 3. Threat model: assets are invoice data (confidential), Stripe keys (critical), the AI
