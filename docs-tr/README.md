@@ -109,6 +109,11 @@ Diyelim agent'a "fatura indirme endpoint'i ekle" dedin:
 Projendeki Security bölümünde yol yazılıdır; agent oraya o yüzden gider. İki dosyanın
 aynı adı taşıması çakışma yaratmaz.
 
+Kullandığın araç proje klasörünün dışını okuyamıyorsa (bazı araçlar sandbox'lıdır,
+bulut agent'lar yerel yolu hiç göremez) çözüm basit: merkez repo'yu projenin içine
+klonlarsın. Detaylar ve on saniyelik doğrulama testi:
+[AGENT-ACCESS.md](../AGENT-ACCESS.md) (İngilizce).
+
 ## 5. Kim neyi yazar ve günceller?
 
 | Dosya | Kim günceller | Ne zaman |

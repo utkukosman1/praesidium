@@ -19,7 +19,10 @@ C:\Users\Utku\Desktop\security for apps
 ```
 
 <!-- If the central repo lives elsewhere on this machine (or was cloned from the
-     private GitHub backup, github.com/utkukosman1/praesidium), update the path above. -->
+     private GitHub backup, github.com/utkukosman1/praesidium), update the path above.
+     If the coding agent cannot read paths outside the project workspace, clone the
+     central repo into the project and point the path at the clone instead - see
+     AGENT-ACCESS.md in the central repository. -->
 
 **Before any security-sensitive change, read the central repository's `AGENTS.md`.** It
 contains the non-negotiable rules and a routing table telling you which standard covers

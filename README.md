@@ -104,6 +104,10 @@ flowchart TD
 4. The agent applies the standard's requirements, writes the tests the standard calls for,
    and explains any non-obvious security choice it made.
 
+If a tool cannot read files outside the project workspace (some agents are sandboxed,
+and remote agents never see local paths), see [AGENT-ACCESS.md](AGENT-ACCESS.md) for
+the clone-into-project fallback and a ten-second way to verify the link works.
+
 ## Central standards vs project decisions
 
 - **Central (here):** what is true for every project. "Passwords are hashed with

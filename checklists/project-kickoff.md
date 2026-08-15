@@ -11,6 +11,9 @@
       copy `SECURITY.md` and `THREAT-MODEL.md`, create `security-decisions/`, paste the
       `## Security` section into the project's own `AGENTS.md` (create it if missing);
       fill the placeholders - especially the central-repo path.
+- [ ] **[MUST]** Verify the agent can reach the central repo: ask it to read the
+      central `AGENTS.md` and state rule 1. If it can't, use the fallback in
+      [AGENT-ACCESS.md](../AGENT-ACCESS.md).
 - [ ] **[MUST]** Threat-model session (2–4h) per
       [methodology/threat-modeling.md](../methodology/threat-modeling.md); results into
       `THREAT-MODEL.md`.

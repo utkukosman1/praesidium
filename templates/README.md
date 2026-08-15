@@ -48,6 +48,9 @@ mkdir security-decisions
    project doesn't have one).
 3. Fill in the `<placeholders>`, delete the instruction comments, and run
    [checklists/project-kickoff.md](../checklists/project-kickoff.md).
+4. Verify the link: ask the agent to read the central repo's `AGENTS.md` and state
+   rule 1. If it can't reach the path, use the fallback in
+   [AGENT-ACCESS.md](../AGENT-ACCESS.md).
 
 Placeholders use `<angle brackets>`; instructions to the filler are in
 `<!-- HTML comments -->` and should be deleted once followed. `SECURITY-DECISION.md` is
